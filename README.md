@@ -53,7 +53,6 @@ const profile = {
   legends: ["Diego Armando Maradona · D10S", "Ivica Osim"],
   links: {
     site: "https://1312ru.com/",
-    bots: "https://wavebots.eu/",
     fediverse: "https://cybercrime.cat/@1312",
   },
 } as const;
@@ -152,16 +151,12 @@ const profile = {
 | Project | Status | Link |
 |:--------|:------:|:-----|
 | **1312.EXE** · Personal site | `ACTIVE` | [1312ru.com](https://1312ru.com/) |
-| **Wave Bots** · Discord bots | `ACTIVE` | [wavebots.eu](https://wavebots.eu/) |
 | **Bio** · `@1312` | `ONLINE` | [cybercrime.cat/@1312](https://cybercrime.cat/@1312) |
 
 <br/>
 
 <a href="https://1312ru.com/">
   <img src="https://img.shields.io/badge/open_1312.EXE-000000?style=for-the-badge&logo=windowsterminal&logoColor=ffffff&labelColor=000000&color=ffffff" alt="Open 1312.EXE" />
-</a>
-<a href="https://wavebots.eu/">
-  <img src="https://img.shields.io/badge/open_Wave_Bots-000000?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=000000&color=ffffff" alt="Open Wave Bots" />
 </a>
 
 </div>
@@ -199,8 +194,6 @@ $ curl -s https://1312ru.com/ | head -c 64
 
 <p>
   <a href="https://1312ru.com/"><strong>website</strong></a>
-  ·
-  <a href="https://wavebots.eu/"><strong>wave bots</strong></a>
   ·
   <a href="https://cybercrime.cat/@1312"><strong>Bio</strong></a>
   ·
