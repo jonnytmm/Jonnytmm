@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://wavebots.eu/uploads/432194939749924896-1789669959072-ultras-liberi-banner-792be31b.png" width="100%" alt="Ultras Liberi" />
+  <img src="https://s1.directupload.eu/images/261201/cavv6szn.png" width="100%" alt="Ultras Liberi" />
 </p>
 
 <p align="center">
